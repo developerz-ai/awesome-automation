@@ -1,0 +1,9 @@
+- { name: Dify, repo: langgenius/dify, licence: open, pick: true, what: "Visual editor for AI apps: models, documents, tools and a ready API.", when: "you want an AI app with little code, on your own server" }
+- { name: LangGraph, repo: langchain-ai/langgraph, licence: open, pick: true, what: "Builds agents as graphs with saved state, in Python.", when: "you write Python and need control over each step" }
+- { name: Mastra, repo: mastra-ai/mastra, licence: core, pick: true, what: "TypeScript framework for agents, workflows and memory.", when: "you write TypeScript" }
+- { name: Composio, repo: ComposioHQ/composio, licence: open, what: "Gives agents tools for many apps and handles the logins." }
+- { name: CrewAI, repo: crewAIInc/crewAI, licence: open, what: "Python framework where several agents with roles work on one task." }
+- { name: Langflow, repo: langflow-ai/langflow, licence: open, what: "Draws agents and AI workflows, and serves them as an API or MCP server." }
+- { name: Microsoft Agent Framework, repo: microsoft/agent-framework, licence: open, what: "Agents and workflows in Python and .NET. The successor of AutoGen." }
+- { name: OpenAI Agents SDK, repo: openai/openai-agents-python, licence: open, what: "Small Python framework for workflows with several agents." }
+- { name: Sim, repo: simstudioai/sim, licence: core, what: "Workspace where a team builds background agents from its processes." }

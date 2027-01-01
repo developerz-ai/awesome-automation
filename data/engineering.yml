@@ -1,0 +1,13 @@
+- { name: Renovate, repo: renovatebot/renovate, licence: open, pick: true, what: "Opens pull requests that update dependencies, in many languages.", when: "you want updates in groups, on a schedule, with your own rules" }
+- { name: developerz.ai, url: "https://developerz.ai", licence: closed, ours: true, free: true, pick: true, what: "AI engineers in a GitHub app: they plan, write, review and maintain code on your servers, with your own AI key.", when: "you want issues and pull requests handled from start to end, not only comments on them", note: "Invite only; free with limits for personal open source." }
+- { name: pre-commit, repo: pre-commit/pre-commit, licence: open, pick: true, what: "Runs checks before each Git commit, in any language.", when: "mistakes should stop before they reach a pull request" }
+- { name: act, repo: nektos/act, licence: open, what: "Runs GitHub Actions on your own computer." }
+- { name: CodeRabbit, url: "https://www.coderabbit.ai", licence: closed, free: true, what: "Reviews pull requests with AI and explains the changes." }
+- { name: Dagger, repo: dagger/dagger, licence: open, what: "Build and test pipelines as code that run the same on a laptop and in CI." }
+- { name: Dependabot, repo: dependabot/dependabot-core, licence: open, what: "GitHub's own pull requests for updates and security fixes." }
+- { name: Devin, url: "https://devin.ai", licence: closed, free: true, what: "AI agent in the cloud that takes a coding task and opens a pull request." }
+- { name: just, repo: casey/just, licence: open, what: "Saves the commands of a project in one file and runs them by name." }
+- { name: OpenHands, repo: OpenHands/OpenHands, licence: open, what: "Runs coding agents on your computer or server, from one place." }
+- { name: Release Please, repo: googleapis/release-please, licence: open, what: "Keeps a release pull request with the changelog and the next version." }
+- { name: semantic-release, repo: semantic-release/semantic-release, licence: open, what: "Picks the version from commit messages and publishes the package." }
+- { name: Task, repo: go-task/task, licence: open, what: "Runs project commands from a YAML file, and skips what is already done." }

@@ -1,0 +1,20 @@
+# Tools that people still recommend and that stopped. `instead` names entries of the list, or a link.
+- { name: AutoGen, repo: microsoft/autogen, since: 2026-11, why: archived, instead: [Microsoft Agent Framework, LangGraph] }
+- { name: Azkaban, repo: azkaban/azkaban, since: 2023-08, why: no change, instead: [Airflow, Kestra] }
+- { name: Beehive, repo: muesli/beehive, since: 2021-12, why: no change, instead: [Huginn, n8n] }
+- { name: CasperJS, repo: casperjs/casperjs, since: 2020-06, why: archived, instead: [Playwright, Puppeteer] }
+- { name: CDK for Terraform, repo: hashicorp/terraform-cdk, since: 2025-12, why: ended by HashiCorp, instead: [Pulumi, OpenTofu] }
+- { name: Conductor by Netflix, repo: Netflix/conductor, since: 2023-12, why: archived, instead: [Conductor] }
+- { name: Cronicle, repo: jhuckaby/Cronicle, since: 2026-12, why: ended by its maker, instead: [xyOps] }
+- { name: Flowise, repo: FlowiseAI/Flowise, since: 2026-08, why: archived, instead: [Langflow, Dify] }
+- { name: Hammerspoon 1, repo: Hammerspoon/hammerspoon, since: 2026-11, why: archived, instead: [Hammerspoon 2] }
+- { name: Headless Recorder, repo: checkly/headless-recorder, since: 2022-12, why: archived, instead: [Playwright, Selenium IDE] }
+- { name: LaVague, repo: lavague-ai/LaVague, since: 2025-01, why: no change, instead: [Browser Use, Stagehand] }
+- { name: Oozie, repo: apache/oozie, since: 2025-03, why: archived, instead: [Airflow] }
+- { name: PhantomJS, repo: ariya/phantomjs, since: 2023-05, why: archived, instead: [Playwright, Puppeteer] }
+- { name: Protractor, repo: angular/protractor, since: 2024-07, why: archived, instead: [Playwright, WebdriverIO] }
+- { name: PyAutoGUI, repo: asweigart/pyautogui, since: 2023-06, why: no change, instead: [Robot Framework, RPA Framework] }
+- { name: SuperAGI, repo: TransformerOptimus/SuperAGI, since: 2025-01, why: no change, instead: [CrewAI, LangGraph] }
+- { name: Swarm by OpenAI, repo: openai/swarm, since: 2026-04, why: replaced by its makers, instead: [OpenAI Agents SDK] }
+- { name: taskt, repo: saucepleez/taskt, since: 2020-05, why: no change, instead: [Robot Framework, AutoHotkey] }
+- { name: Watchtower, repo: containrrr/watchtower, since: 2025-12, why: archived, instead: [What's Up Docker, Diun] }

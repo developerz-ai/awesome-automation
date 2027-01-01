@@ -1,0 +1,12 @@
+- { name: Browser Use, repo: browser-use/browser-use, licence: open, pick: true, what: "Gives an AI agent a browser and a task in plain words.", when: "the page changes often or the steps are not known before" }
+- { name: changedetection.io, repo: dgtlmoon/changedetection.io, licence: open, pick: true, what: "Watches web pages and sends a message when something changes.", when: "you only need to know that a price or a text changed" }
+- { name: Playwright, repo: microsoft/playwright, licence: open, pick: true, what: "Drives Chromium, Firefox and WebKit from code, for tests and for work.", when: "you can write the steps as code" }
+- { name: Apify, url: "https://apify.com", licence: closed, free: true, what: "Runs scrapers in the cloud and sells ready ones for many sites." }
+- { name: Browserbase, url: "https://www.browserbase.com", licence: closed, free: true, what: "Hosted browsers for scripts and AI agents." }
+- { name: Crawlee, repo: apify/crawlee, licence: open, what: "Library for crawlers in JavaScript and TypeScript, with queues, retries and storage." }
+- { name: Firecrawl, repo: firecrawl/firecrawl, licence: open, what: "Turns websites into Markdown or data for AI, as an API or on your server." }
+- { name: Puppeteer, repo: puppeteer/puppeteer, licence: open, what: "Controls Chrome and Firefox from JavaScript." }
+- { name: Scrapy, repo: scrapy/scrapy, licence: open, what: "Python framework for crawling many pages and saving the data." }
+- { name: Selenium, repo: SeleniumHQ/selenium, licence: open, what: "Controls browsers through the WebDriver standard, from many languages." }
+- { name: Skyvern, repo: Skyvern-AI/skyvern, licence: open, what: "Does browser tasks with AI that looks at the page, for sites without an API." }
+- { name: Stagehand, repo: browserbase/stagehand, licence: open, what: "Browser SDK where a step is code or a sentence." }

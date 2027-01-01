@@ -1,0 +1,4 @@
+- { name: listmonk, repo: knadh/listmonk, licence: open, pick: true, what: "Newsletters and mailing lists from one program and a Postgres database.", when: "you send newsletters and have your own mail server or mail API" }
+- { name: Mautic, repo: mautic/mautic, licence: open, pick: true, what: "Campaigns that react to what people do: mail, forms, pages, points.", when: "different people must get different messages over weeks" }
+- { name: Postiz, repo: gitroomhq/postiz-app, licence: open, what: "Plans and publishes posts on social networks." }
+- { name: Twenty, repo: twentyhq/twenty, licence: core, what: "CRM that you can host and change, with workflows." }

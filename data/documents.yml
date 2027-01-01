@@ -1,0 +1,5 @@
+- { name: Docling, repo: docling-project/docling, licence: open, pick: true, what: "Turns PDF, Word and other files into clean text and tables, as a Python library.", when: "a program or an AI model must read documents" }
+- { name: Paperless-ngx, repo: paperless-ngx/paperless-ngx, licence: open, pick: true, what: "Scans, reads, tags and archives documents on your own server.", when: "you want all paper and PDF files in one place you can search" }
+- { name: Documenso, repo: documenso/documenso, licence: core, what: "Sends documents for signature, hosted by you or by them." }
+- { name: DocuSeal, repo: docusealco/docuseal, licence: open, what: "PDF forms that people fill in and sign online, with an API." }
+- { name: Stirling PDF, repo: Stirling-Tools/Stirling-PDF, licence: core, what: "Edits, splits, merges, converts and signs PDF files, with an API on your server." }

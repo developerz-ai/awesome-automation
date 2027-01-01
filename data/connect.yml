@@ -1,0 +1,10 @@
+- { name: Activepieces, repo: activepieces/activepieces, licence: core, pick: true, what: "Visual builder that connects apps and AI models; new connectors are small TypeScript packages.", when: "you want to host it yourself and add your own connectors" }
+- { name: n8n, repo: n8n-io/n8n, licence: source, pick: true, what: "Visual workflows with code steps and AI agents, in the cloud or on your server.", when: "you mix ready connectors with your own code", note: "The licence allows use inside your company, not selling it as a service." }
+- { name: Node-RED, repo: node-red/node-red, licence: open, pick: true, what: "Draws event-driven flows in the browser; common with sensors, MQTT and small devices.", when: "hardware or a Raspberry Pi is part of it" }
+- { name: Zapier, url: "https://zapier.com", licence: closed, free: true, pick: true, what: "Hosted service that connects thousands of web apps with triggers and actions.", when: "you never want to run a server and the app you need is rare" }
+- { name: Automatisch, repo: automatisch/automatisch, licence: core, what: "Self-hosted business automation that works like Zapier.", note: "Last change in January 2026." }
+- { name: Huginn, repo: huginn/huginn, licence: open, what: "Agents that watch websites and events and act for you, on your own server." }
+- { name: IFTTT, url: "https://ifttt.com", licence: closed, free: true, what: "Simple \"if this, then that\" rules between web services, phones and smart home devices." }
+- { name: Make, url: "https://www.make.com", licence: closed, free: true, what: "Hosted visual builder for scenarios with branches, loops and data mapping." }
+- { name: Pipedream, repo: PipedreamHQ/pipedream, url: "https://pipedream.com", licence: source, hosted: true, free: true, what: "Hosted workflows and ready API actions, with code steps and managed logins." }
+- { name: Power Automate, url: "https://www.microsoft.com/en-us/power-platform/products/power-automate", licence: closed, what: "Microsoft's flows for Microsoft 365, other apps and the Windows desktop." }

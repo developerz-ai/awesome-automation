@@ -1,0 +1,7 @@
+- { name: AutoHotkey, repo: AutoHotkey/AutoHotkey, licence: open, pick: true, what: "Hotkeys, text shortcuts and scripts for Windows.", when: "you use Windows and repeat the same keys and clicks" }
+- { name: Robot Framework, repo: robotframework/robotframework, licence: open, pick: true, what: "Tests and office robots written as readable steps, with many libraries.", when: "a team, not one person, must read and keep the steps" }
+- { name: Espanso, repo: espanso/espanso, licence: open, what: "Types long texts for a short keyword, on Windows, macOS and Linux." }
+- { name: Hammerspoon 2, repo: Hammerspoon/Hammerspoon2, licence: open, what: "Scripts windows, keys and apps on macOS. The new version by the maker of Hammerspoon." }
+- { name: RPA Framework, repo: robocorp/rpaframework, licence: open, what: "Python libraries for Excel, PDF, mail, browser and desktop robots." }
+- { name: Shortcuts, url: "https://support.apple.com/guide/shortcuts/welcome/ios", licence: closed, what: "Apple's built-in app that joins actions of other apps into one tap." }
+- { name: TagUI, repo: aisingapore/TagUI, licence: open, what: "Command-line robot that clicks and types on websites and the desktop from simple scripts." }

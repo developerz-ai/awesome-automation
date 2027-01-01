@@ -1,0 +1,7 @@
+- { name: Appsmith, repo: appsmithorg/appsmith, licence: open, pick: true, what: "Admin panels and dashboards on top of your databases and APIs.", when: "the data is already in a database" }
+- { name: NocoDB, repo: nocodb/nocodb, licence: source, pick: true, what: "Turns a database into a shared spreadsheet with forms and automations.", when: "a spreadsheet grew too big" }
+- { name: Baserow, repo: baserow/baserow, licence: core, what: "Databases, forms, apps and automations without code." }
+- { name: Budibase, repo: Budibase/budibase, licence: open, what: "Internal apps, automations and agents on your data." }
+- { name: Formbricks, repo: formbricks/formbricks, licence: core, what: "Surveys in an app, on a website, by link or by mail." }
+- { name: Retool, url: "https://retool.com", licence: closed, what: "Internal tools from ready parts, connected to databases and APIs." }
+- { name: ToolJet, repo: ToolJet/ToolJet, licence: open, what: "Internal tools with a visual editor, on your own server." }

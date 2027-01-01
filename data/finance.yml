@@ -1,0 +1,10 @@
+- { name: ERPNext, repo: frappe/erpnext, licence: open, pick: true, what: "Accounting, stock, orders and staff in one system that you can host.", when: "a company wants one open system and has someone to set it up" }
+- { name: Invoice Ninja, repo: invoiceninja/invoiceninja, licence: source, pick: true, what: "Invoices, quotes, payments and time tracking, with invoices that repeat on their own.", when: "a freelancer or small firm mostly sends invoices" }
+- { name: Actual, repo: actualbudget/actual, licence: open, what: "Personal budget that lives on your device and syncs between devices." }
+- { name: Akaunting, repo: akaunting/akaunting, licence: source, what: "Online accounting for small businesses and freelancers." }
+- { name: Firefly III, repo: firefly-iii/firefly-iii, licence: open, what: "Personal finances on your server, with rules that sort transactions." }
+- { name: Midday, repo: midday-ai/midday, licence: open, what: "Invoices, time tracking and matching of receipts for people who work alone." }
+- { name: Numeric, url: "https://www.numeric.io", licence: closed, what: "Month-end close and reports for finance teams." }
+- { name: Odoo, repo: odoo/odoo, licence: open, what: "Business apps that work together: sales, accounting, stock, website.", note: "Some apps are only in the paid edition." }
+- { name: Ramp, url: "https://ramp.com", licence: closed, free: true, what: "Company cards, expenses and paying bills." }
+- { name: Vic.ai, url: "https://www.vic.ai", licence: closed, what: "Reads supplier invoices and prepares them for approval and payment." }

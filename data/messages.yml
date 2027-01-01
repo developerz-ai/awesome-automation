@@ -1,0 +1,5 @@
+- { name: Apprise, repo: caronc/apprise, licence: open, pick: true, what: "Sends one message to almost any service: chat, mail, SMS, push.", when: "a script must tell people something, and they use different apps" }
+- { name: ntfy, repo: binwiederhier/ntfy, licence: open, pick: true, what: "Push messages to your phone or desktop from one HTTP request.", when: "you want a message from a script in one line" }
+- { name: Chatwoot, repo: chatwoot/chatwoot, licence: core, what: "Support desk for live chat, mail and social messages, with rules that sort them." }
+- { name: Novu, repo: novuhq/novu, licence: core, what: "Notifications for your product: inbox, mail, SMS and chat through one API." }
+- { name: Typebot, repo: baptisteArno/typebot.io, licence: source, what: "Draws chatbots that ask questions, collect answers and call other services." }

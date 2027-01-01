@@ -1,0 +1,8 @@
+- { name: k6, repo: grafana/k6, licence: open, pick: true, what: "Load tests written in JavaScript, run from the command line.", when: "you want to know how many users the app can take" }
+- { name: Maestro, repo: mobile-dev-inc/Maestro, licence: open, pick: true, what: "Tests mobile and web apps with short YAML flows.", when: "the app is on a phone and you want tests the same day" }
+- { name: Appium, repo: appium/appium, licence: open, what: "Controls mobile, desktop and web apps through the WebDriver standard." }
+- { name: Cypress, repo: cypress-io/cypress, licence: open, what: "Browser and component tests in JavaScript, with a view of every step." }
+- { name: Selenium IDE, repo: SeleniumHQ/selenium-ide, licence: open, what: "Records clicks in the browser and plays them again." }
+- { name: TestCafe, repo: DevExpress/testcafe, licence: open, what: "Browser tests in Node.js that need no browser driver." }
+- { name: UI Debugger MCP, repo: developerz-ai/ui-debugger-mcp, licence: open, ours: true, what: "Lets a coding agent use the app it wrote, in a browser, on the desktop or on Android, and report what is broken." }
+- { name: WebdriverIO, repo: webdriverio/webdriverio, licence: open, what: "Browser and mobile tests for Node.js, on WebDriver and Appium." }

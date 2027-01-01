@@ -1,0 +1,7 @@
+- { name: Ansible, repo: ansible/ansible, licence: open, pick: true, what: "Sets up servers over SSH from YAML files, with nothing installed on them.", when: "you have machines to configure" }
+- { name: OpenTofu, repo: opentofu/opentofu, licence: open, pick: true, what: "Describes cloud resources in files, then creates and changes them. The open fork of Terraform.", when: "you have cloud resources to create" }
+- { name: Diun, repo: crazy-max/diun, licence: open, what: "Tells you when a Docker image has a new version." }
+- { name: Pulumi, repo: pulumi/pulumi, licence: open, what: "Cloud resources in TypeScript, Python, Go and other languages." }
+- { name: Rundeck, repo: rundeck/rundeck, licence: open, what: "Lets others run your scripts safely from a web page, with rights and logs." }
+- { name: StackStorm, repo: StackStorm/st2, licence: open, what: "Reacts to events from monitoring and runs the repair steps." }
+- { name: What's Up Docker, repo: getwud/wud, licence: open, what: "Watches your containers for new image versions, tells you, and can update them." }

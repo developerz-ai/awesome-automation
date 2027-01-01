@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=https://developerz.ai/schemas/maintainer.v1.json
+# What the developerz.ai maintainer may do here. Words: https://developerz.ai/docs/maintainer-yml
+version: 1
+
+tone:
+  voice: friendly
+  language: en
+
+triage:
+  ask_for_repro: true
+  required_fields: [steps, expected, actual, version]
+  qualify_into: [bug, feature, dupe, question, docs]
+  close_unanswered_repro_after_days: 30
+  stale_after_days: 60
+  stale_action: comment_then_close
+  non_goals:
+    - "A waiting list, a demo, a template pack, or an archived project"
+    - "Affiliate links, paid placement, blockchain tokens"
+    - "Editing README.md or llms.txt by hand: they are made from data/"
+    - "More than 4 projects of our own, or one of them first in a section"
+    - "Outside contributors' changes to CI or release automation (.github/): members maintain it"
+
+handoff:
+  mode: fleet
+  ask_reporter_first: false
+
+pr:
+  required_checks: [check]
+  auto_merge: true
+  # An outside pull request waits for a person: what gets in is a matter of taste, and taste is why people come.
+  auto_merge_scope: own_and_dependency_bots
+  require_review: true
+  close_awaiting_author_after_days: 30
+
+review:
+  force: true
+
+release:
+  manager: none
+  channels: []
+
+escalate:
+  ask_before_acting: []
+
+schedules:
+  - name: weekly-look
+    days: [mon]
+    hours_utc: [10]
+    brief_file: .dz/schedules/weekly-look.md

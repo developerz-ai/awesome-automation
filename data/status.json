@@ -1,0 +1,361 @@
+{
+  "checked": "2027-01-01",
+  "entries": {
+    "activepieces/activepieces": {
+      "changed": "2026-12-31"
+    },
+    "n8n-io/n8n": {
+      "changed": "2027-01-01"
+    },
+    "node-red/node-red": {
+      "changed": "2026-12-18"
+    },
+    "https://zapier.com": {},
+    "automatisch/automatisch": {
+      "changed": "2026-01-15"
+    },
+    "huginn/huginn": {
+      "changed": "2027-01-01"
+    },
+    "https://ifttt.com": {},
+    "https://www.make.com": {},
+    "PipedreamHQ/pipedream": {
+      "changed": "2026-12-17"
+    },
+    "https://www.microsoft.com/en-us/power-platform/products/power-automate": {},
+    "apache/airflow": {
+      "changed": "2027-01-01"
+    },
+    "temporalio/temporal": {
+      "changed": "2026-12-23"
+    },
+    "triggerdotdev/trigger.dev": {
+      "changed": "2026-12-16"
+    },
+    "windmill-labs/windmill": {
+      "changed": "2027-01-01"
+    },
+    "argoproj/argo-workflows": {
+      "changed": "2026-12-30"
+    },
+    "conductor-oss/conductor": {
+      "changed": "2026-12-31"
+    },
+    "dagster-io/dagster": {
+      "changed": "2026-12-31"
+    },
+    "dbos-inc/dbos-transact-ts": {
+      "changed": "2026-12-18"
+    },
+    "elsa-workflows/elsa-core": {
+      "changed": "2027-01-01"
+    },
+    "hatchet-dev/hatchet": {
+      "changed": "2027-01-01"
+    },
+    "inngest/inngest": {
+      "changed": "2026-12-29"
+    },
+    "kestra-io/kestra": {
+      "changed": "2026-12-31"
+    },
+    "PrefectHQ/prefect": {
+      "changed": "2026-12-31"
+    },
+    "restatedev/restate": {
+      "changed": "2026-12-30"
+    },
+    "dagucloud/dagu": {
+      "changed": "2027-01-01"
+    },
+    "healthchecks/healthchecks": {
+      "changed": "2026-12-28"
+    },
+    "dkron-io/dkron": {
+      "changed": "2026-12-30"
+    },
+    "mcuadros/ofelia": {
+      "changed": "2026-11-15"
+    },
+    "pixlcore/xyops": {
+      "changed": "2026-12-31"
+    },
+    "https://www.lindy.ai": {},
+    "onyx-dot-app/onyx": {
+      "changed": "2027-01-01"
+    },
+    "https://www.tesote.ai": {},
+    "https://dust.tt": {},
+    "https://www.glean.com": {},
+    "https://www.gumloop.com": {},
+    "https://relevanceai.com": {},
+    "langgenius/dify": {
+      "changed": "2026-12-31"
+    },
+    "langchain-ai/langgraph": {
+      "changed": "2027-01-01"
+    },
+    "mastra-ai/mastra": {
+      "changed": "2027-01-01"
+    },
+    "ComposioHQ/composio": {
+      "changed": "2026-12-30"
+    },
+    "crewAIInc/crewAI": {
+      "changed": "2026-12-31"
+    },
+    "langflow-ai/langflow": {
+      "changed": "2026-12-29"
+    },
+    "microsoft/agent-framework": {
+      "changed": "2026-12-31"
+    },
+    "openai/openai-agents-python": {
+      "changed": "2027-01-01"
+    },
+    "simstudioai/sim": {
+      "changed": "2027-01-01"
+    },
+    "frappe/erpnext": {
+      "changed": "2027-01-01"
+    },
+    "invoiceninja/invoiceninja": {
+      "changed": "2026-12-29"
+    },
+    "actualbudget/actual": {
+      "changed": "2027-01-01"
+    },
+    "akaunting/akaunting": {
+      "changed": "2027-01-01"
+    },
+    "firefly-iii/firefly-iii": {
+      "changed": "2026-12-29"
+    },
+    "midday-ai/midday": {
+      "changed": "2026-06-13"
+    },
+    "https://www.numeric.io": {},
+    "odoo/odoo": {
+      "changed": "2027-01-01"
+    },
+    "https://ramp.com": {},
+    "https://www.vic.ai": {},
+    "docling-project/docling": {
+      "changed": "2027-01-01"
+    },
+    "paperless-ngx/paperless-ngx": {
+      "changed": "2027-01-01"
+    },
+    "documenso/documenso": {
+      "changed": "2026-12-22"
+    },
+    "docusealco/docuseal": {
+      "changed": "2026-12-28"
+    },
+    "Stirling-Tools/Stirling-PDF": {
+      "changed": "2027-01-01"
+    },
+    "browser-use/browser-use": {
+      "changed": "2026-12-26"
+    },
+    "dgtlmoon/changedetection.io": {
+      "changed": "2026-12-28"
+    },
+    "microsoft/playwright": {
+      "changed": "2027-01-01"
+    },
+    "https://apify.com": {},
+    "https://www.browserbase.com": {},
+    "apify/crawlee": {
+      "changed": "2026-12-31"
+    },
+    "firecrawl/firecrawl": {
+      "changed": "2027-01-01"
+    },
+    "puppeteer/puppeteer": {
+      "changed": "2026-12-31"
+    },
+    "scrapy/scrapy": {
+      "changed": "2026-12-28"
+    },
+    "SeleniumHQ/selenium": {
+      "changed": "2027-01-01"
+    },
+    "Skyvern-AI/skyvern": {
+      "changed": "2027-01-01"
+    },
+    "browserbase/stagehand": {
+      "changed": "2026-12-24"
+    },
+    "AutoHotkey/AutoHotkey": {
+      "changed": "2026-12-29"
+    },
+    "robotframework/robotframework": {
+      "changed": "2026-12-31"
+    },
+    "espanso/espanso": {
+      "changed": "2026-12-27"
+    },
+    "Hammerspoon/Hammerspoon2": {
+      "changed": "2026-12-26"
+    },
+    "robocorp/rpaframework": {
+      "changed": "2026-12-21"
+    },
+    "https://support.apple.com/guide/shortcuts/welcome/ios": {},
+    "aisingapore/TagUI": {
+      "changed": "2026-11-08"
+    },
+    "renovatebot/renovate": {
+      "changed": "2027-01-01"
+    },
+    "https://developerz.ai": {},
+    "pre-commit/pre-commit": {
+      "changed": "2026-12-29"
+    },
+    "nektos/act": {
+      "changed": "2026-11-27"
+    },
+    "https://www.coderabbit.ai": {},
+    "dagger/dagger": {
+      "changed": "2026-12-31"
+    },
+    "dependabot/dependabot-core": {
+      "changed": "2026-12-29"
+    },
+    "https://devin.ai": {},
+    "casey/just": {
+      "changed": "2026-12-30"
+    },
+    "OpenHands/OpenHands": {
+      "changed": "2027-01-01"
+    },
+    "googleapis/release-please": {
+      "changed": "2026-12-30"
+    },
+    "semantic-release/semantic-release": {
+      "changed": "2026-12-25"
+    },
+    "go-task/task": {
+      "changed": "2026-12-25"
+    },
+    "ansible/ansible": {
+      "changed": "2026-12-31"
+    },
+    "opentofu/opentofu": {
+      "changed": "2026-12-28"
+    },
+    "crazy-max/diun": {
+      "changed": "2026-12-13"
+    },
+    "pulumi/pulumi": {
+      "changed": "2026-12-30"
+    },
+    "rundeck/rundeck": {
+      "changed": "2026-12-23"
+    },
+    "StackStorm/st2": {
+      "changed": "2026-12-08"
+    },
+    "getwud/wud": {
+      "changed": "2027-01-01"
+    },
+    "grafana/k6": {
+      "changed": "2026-12-28"
+    },
+    "mobile-dev-inc/Maestro": {
+      "changed": "2026-12-30"
+    },
+    "appium/appium": {
+      "changed": "2027-01-01"
+    },
+    "cypress-io/cypress": {
+      "changed": "2027-01-01"
+    },
+    "SeleniumHQ/selenium-ide": {
+      "changed": "2027-01-01"
+    },
+    "DevExpress/testcafe": {
+      "changed": "2026-12-29"
+    },
+    "developerz-ai/ui-debugger-mcp": {
+      "changed": "2026-12-29"
+    },
+    "webdriverio/webdriverio": {
+      "changed": "2027-01-01"
+    },
+    "caronc/apprise": {
+      "changed": "2026-12-31"
+    },
+    "binwiederhier/ntfy": {
+      "changed": "2027-01-01"
+    },
+    "chatwoot/chatwoot": {
+      "changed": "2026-12-30"
+    },
+    "novuhq/novu": {
+      "changed": "2027-01-01"
+    },
+    "baptisteArno/typebot.io": {
+      "changed": "2026-12-30"
+    },
+    "airbytehq/airbyte": {
+      "changed": "2026-12-23"
+    },
+    "dbt-labs/dbt": {
+      "changed": "2026-12-27"
+    },
+    "debezium/debezium": {
+      "changed": "2026-12-31"
+    },
+    "meltano/meltano": {
+      "changed": "2026-12-31"
+    },
+    "NangoHQ/nango": {
+      "changed": "2026-12-30"
+    },
+    "apache/nifi": {
+      "changed": "2026-12-29"
+    },
+    "appsmithorg/appsmith": {
+      "changed": "2027-01-01"
+    },
+    "nocodb/nocodb": {
+      "changed": "2026-12-31"
+    },
+    "baserow/baserow": {
+      "changed": "2026-12-30"
+    },
+    "Budibase/budibase": {
+      "changed": "2026-12-30"
+    },
+    "formbricks/formbricks": {
+      "changed": "2026-12-31"
+    },
+    "https://retool.com": {},
+    "ToolJet/ToolJet": {
+      "changed": "2026-12-30"
+    },
+    "knadh/listmonk": {
+      "changed": "2026-12-31"
+    },
+    "mautic/mautic": {
+      "changed": "2027-01-01"
+    },
+    "gitroomhq/postiz-app": {
+      "changed": "2027-01-01"
+    },
+    "twentyhq/twenty": {
+      "changed": "2027-01-01"
+    },
+    "home-assistant/core": {
+      "changed": "2027-01-01"
+    },
+    "esphome/esphome": {
+      "changed": "2027-01-01"
+    },
+    "openhab/openhab-core": {
+      "changed": "2027-01-01"
+    }
+  }
+}

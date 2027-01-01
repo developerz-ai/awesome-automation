@@ -1,0 +1,7 @@
+name: Something is wrong, or stopped
+description: A false claim, a wrong licence or link, or a tool that ended
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What is wrong?, description: "A link that shows it helps most." }
+    validations: { required: true }

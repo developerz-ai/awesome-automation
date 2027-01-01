@@ -1,0 +1,14 @@
+- { name: Airflow, repo: apache/airflow, licence: open, pick: true, what: "Plans, runs and watches batch workflows written in Python.", when: "a data team runs batch jobs at fixed times" }
+- { name: Temporal, repo: temporalio/temporal, licence: open, pick: true, what: "Runs workflows that continue where they stopped after a crash, with SDKs for several languages.", when: "a lost step costs money and you can run a cluster or pay for the cloud" }
+- { name: Trigger.dev, repo: triggerdotdev/trigger.dev, licence: open, pick: true, what: "Long-running tasks and AI workflows in TypeScript, with retries, queues and schedules.", when: "your app is TypeScript and you want jobs without limits on time" }
+- { name: Windmill, repo: windmill-labs/windmill, licence: core, pick: true, what: "Turns scripts into workflows, schedules and small web apps.", when: "a team has many scripts and wants one place for them" }
+- { name: Argo Workflows, repo: argoproj/argo-workflows, licence: open, what: "Runs each step of a workflow as a container on Kubernetes." }
+- { name: Conductor, repo: conductor-oss/conductor, licence: open, what: "Durable workflows across services and AI agents. Started at Netflix." }
+- { name: Dagster, repo: dagster-io/dagster, licence: open, what: "Builds and watches data pipelines around the tables and files they make." }
+- { name: DBOS, repo: dbos-inc/dbos-transact-ts, licence: open, what: "Durable workflows and queues as a library, with Postgres as the only server." }
+- { name: Elsa, repo: elsa-workflows/elsa-core, licence: open, what: "Workflow engine for .NET apps." }
+- { name: Hatchet, repo: hatchet-dev/hatchet, licence: open, what: "Background tasks and durable workflows for Python, TypeScript, Go and Ruby." }
+- { name: Inngest, repo: inngest/inngest, licence: source, what: "Step functions started by events, for serverless and normal servers." }
+- { name: Kestra, repo: kestra-io/kestra, licence: open, what: "Workflows as YAML, for data, servers and business processes." }
+- { name: Prefect, repo: PrefectHQ/prefect, licence: open, what: "Turns Python functions into workflows with retries, schedules and a dashboard." }
+- { name: Restate, repo: restatedev/restate, licence: source, what: "Makes functions and services durable, so they finish after a failure." }

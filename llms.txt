@@ -1,0 +1,208 @@
+# Awesome Automation
+
+> Tools that do repeated work, by the job they do. Each one is checked every week (last: 2027-01-01).
+
+## Connect Apps Without Code
+
+- [Activepieces](https://github.com/activepieces/activepieces): Visual builder that connects apps and AI models; new connectors are small TypeScript packages. Pick it when you want to host it yourself and add your own connectors. (open core)
+- [n8n](https://github.com/n8n-io/n8n): Visual workflows with code steps and AI agents, in the cloud or on your server. Pick it when you mix ready connectors with your own code. The licence allows use inside your company, not selling it as a service. (source available)
+- [Node-RED](https://github.com/node-red/node-red): Draws event-driven flows in the browser; common with sensors, MQTT and small devices. Pick it when hardware or a Raspberry Pi is part of it. (open source)
+- [Zapier](https://zapier.com): Hosted service that connects thousands of web apps with triggers and actions. Pick it when you never want to run a server and the app you need is rare. (closed, free plan)
+- [Automatisch](https://github.com/automatisch/automatisch): Self-hosted business automation that works like Zapier. Last change in January 2026. (open core)
+- [Huginn](https://github.com/huginn/huginn): Agents that watch websites and events and act for you, on your own server. (open source)
+- [IFTTT](https://ifttt.com): Simple "if this, then that" rules between web services, phones and smart home devices. (closed, free plan)
+- [Make](https://www.make.com): Hosted visual builder for scenarios with branches, loops and data mapping. (closed, free plan)
+- [Pipedream](https://pipedream.com): Hosted workflows and ready API actions, with code steps and managed logins. (source available, free plan)
+- [Power Automate](https://www.microsoft.com/en-us/power-platform/products/power-automate): Microsoft's flows for Microsoft 365, other apps and the Windows desktop. (closed)
+
+## Workflows in Code
+
+- [Airflow](https://github.com/apache/airflow): Plans, runs and watches batch workflows written in Python. Pick it when a data team runs batch jobs at fixed times. (open source)
+- [Temporal](https://github.com/temporalio/temporal): Runs workflows that continue where they stopped after a crash, with SDKs for several languages. Pick it when a lost step costs money and you can run a cluster or pay for the cloud. (open source)
+- [Trigger.dev](https://github.com/triggerdotdev/trigger.dev): Long-running tasks and AI workflows in TypeScript, with retries, queues and schedules. Pick it when your app is TypeScript and you want jobs without limits on time. (open source)
+- [Windmill](https://github.com/windmill-labs/windmill): Turns scripts into workflows, schedules and small web apps. Pick it when a team has many scripts and wants one place for them. (open core)
+- [Argo Workflows](https://github.com/argoproj/argo-workflows): Runs each step of a workflow as a container on Kubernetes. (open source)
+- [Conductor](https://github.com/conductor-oss/conductor): Durable workflows across services and AI agents. Started at Netflix. (open source)
+- [Dagster](https://github.com/dagster-io/dagster): Builds and watches data pipelines around the tables and files they make. (open source)
+- [DBOS](https://github.com/dbos-inc/dbos-transact-ts): Durable workflows and queues as a library, with Postgres as the only server. (open source)
+- [Elsa](https://github.com/elsa-workflows/elsa-core): Workflow engine for .NET apps. (open source)
+- [Hatchet](https://github.com/hatchet-dev/hatchet): Background tasks and durable workflows for Python, TypeScript, Go and Ruby. (open source)
+- [Inngest](https://github.com/inngest/inngest): Step functions started by events, for serverless and normal servers. (source available)
+- [Kestra](https://github.com/kestra-io/kestra): Workflows as YAML, for data, servers and business processes. (open source)
+- [Prefect](https://github.com/PrefectHQ/prefect): Turns Python functions into workflows with retries, schedules and a dashboard. (open source)
+- [Restate](https://github.com/restatedev/restate): Makes functions and services durable, so they finish after a failure. (source available)
+
+## Run on a Schedule
+
+- [Dagu](https://github.com/dagucloud/dagu): Runs scripts, SSH commands and containers from YAML files, with a web page to watch them. Pick it when cron is not enough and a big platform is too much. (open source)
+- [Healthchecks](https://github.com/healthchecks/healthchecks): Waits for a ping from each job and tells you when one did not come. Pick it when you have cron jobs and would not notice if one stopped. (open source)
+- [Dkron](https://github.com/dkron-io/dkron): Cron on several machines, which keeps going when one fails. (open source)
+- [Ofelia](https://github.com/mcuadros/ofelia): Cron for Docker: runs jobs in containers on a schedule. (open source)
+- [xyOps](https://github.com/pixlcore/xyops): Schedules jobs on many servers, with visual workflows, monitoring and alerts. The successor of Cronicle. (open source)
+
+## AI Agents for a Business
+
+- [Lindy](https://www.lindy.ai): Hosted AI assistant that connects to a team's tools and does tasks in them. Pick it when a small team wants help with mail, meetings and follow-ups. (closed)
+- [Onyx](https://github.com/onyx-dot-app/onyx): AI chat and search over a company's documents and apps, with any model. Pick it when people lose time looking for answers and the data must stay with you. (open core)
+- [Tesote AI](https://www.tesote.ai): AI agents that read the systems a company already runs on, starting with finance. A person approves what is hard to undo. Pick it when you want cash position, reports and daily operations from your banks and ERP in one place. Hosted; the price is set on a call. (closed, made by the keepers of this list)
+- [Dust](https://dust.tt): Agents that a team builds and shares, connected to its knowledge and tools. (closed)
+- [Glean](https://www.glean.com): Search, assistant and agents over the data of a large company. (closed)
+- [Gumloop](https://www.gumloop.com): Agent builder for teams, where IT controls who can reach what. (closed)
+- [Relevance AI](https://relevanceai.com): AI agents for sales and revenue teams. (closed)
+
+## Build Your Own AI Agents
+
+- [Dify](https://github.com/langgenius/dify): Visual editor for AI apps: models, documents, tools and a ready API. Pick it when you want an AI app with little code, on your own server. (open source)
+- [LangGraph](https://github.com/langchain-ai/langgraph): Builds agents as graphs with saved state, in Python. Pick it when you write Python and need control over each step. (open source)
+- [Mastra](https://github.com/mastra-ai/mastra): TypeScript framework for agents, workflows and memory. Pick it when you write TypeScript. (open core)
+- [Composio](https://github.com/ComposioHQ/composio): Gives agents tools for many apps and handles the logins. (open source)
+- [CrewAI](https://github.com/crewAIInc/crewAI): Python framework where several agents with roles work on one task. (open source)
+- [Langflow](https://github.com/langflow-ai/langflow): Draws agents and AI workflows, and serves them as an API or MCP server. (open source)
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework): Agents and workflows in Python and .NET. The successor of AutoGen. (open source)
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python): Small Python framework for workflows with several agents. (open source)
+- [Sim](https://github.com/simstudioai/sim): Workspace where a team builds background agents from its processes. (open core)
+
+## Finance and Invoices
+
+- [ERPNext](https://github.com/frappe/erpnext): Accounting, stock, orders and staff in one system that you can host. Pick it when a company wants one open system and has someone to set it up. (open source)
+- [Invoice Ninja](https://github.com/invoiceninja/invoiceninja): Invoices, quotes, payments and time tracking, with invoices that repeat on their own. Pick it when a freelancer or small firm mostly sends invoices. (source available)
+- [Actual](https://github.com/actualbudget/actual): Personal budget that lives on your device and syncs between devices. (open source)
+- [Akaunting](https://github.com/akaunting/akaunting): Online accounting for small businesses and freelancers. (source available)
+- [Firefly III](https://github.com/firefly-iii/firefly-iii): Personal finances on your server, with rules that sort transactions. (open source)
+- [Midday](https://github.com/midday-ai/midday): Invoices, time tracking and matching of receipts for people who work alone. (open source)
+- [Numeric](https://www.numeric.io): Month-end close and reports for finance teams. (closed)
+- [Odoo](https://github.com/odoo/odoo): Business apps that work together: sales, accounting, stock, website. Some apps are only in the paid edition. (open source)
+- [Ramp](https://ramp.com): Company cards, expenses and paying bills. (closed, free plan)
+- [Vic.ai](https://www.vic.ai): Reads supplier invoices and prepares them for approval and payment. (closed)
+
+## Documents and Signatures
+
+- [Docling](https://github.com/docling-project/docling): Turns PDF, Word and other files into clean text and tables, as a Python library. Pick it when a program or an AI model must read documents. (open source)
+- [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx): Scans, reads, tags and archives documents on your own server. Pick it when you want all paper and PDF files in one place you can search. (open source)
+- [Documenso](https://github.com/documenso/documenso): Sends documents for signature, hosted by you or by them. (open core)
+- [DocuSeal](https://github.com/docusealco/docuseal): PDF forms that people fill in and sign online, with an API. (open source)
+- [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF): Edits, splits, merges, converts and signs PDF files, with an API on your server. (open core)
+
+## Websites and Browsers
+
+- [Browser Use](https://github.com/browser-use/browser-use): Gives an AI agent a browser and a task in plain words. Pick it when the page changes often or the steps are not known before. (open source)
+- [changedetection.io](https://github.com/dgtlmoon/changedetection.io): Watches web pages and sends a message when something changes. Pick it when you only need to know that a price or a text changed. (open source)
+- [Playwright](https://github.com/microsoft/playwright): Drives Chromium, Firefox and WebKit from code, for tests and for work. Pick it when you can write the steps as code. (open source)
+- [Apify](https://apify.com): Runs scrapers in the cloud and sells ready ones for many sites. (closed, free plan)
+- [Browserbase](https://www.browserbase.com): Hosted browsers for scripts and AI agents. (closed, free plan)
+- [Crawlee](https://github.com/apify/crawlee): Library for crawlers in JavaScript and TypeScript, with queues, retries and storage. (open source)
+- [Firecrawl](https://github.com/firecrawl/firecrawl): Turns websites into Markdown or data for AI, as an API or on your server. (open source)
+- [Puppeteer](https://github.com/puppeteer/puppeteer): Controls Chrome and Firefox from JavaScript. (open source)
+- [Scrapy](https://github.com/scrapy/scrapy): Python framework for crawling many pages and saving the data. (open source)
+- [Selenium](https://github.com/SeleniumHQ/selenium): Controls browsers through the WebDriver standard, from many languages. (open source)
+- [Skyvern](https://github.com/Skyvern-AI/skyvern): Does browser tasks with AI that looks at the page, for sites without an API. (open source)
+- [Stagehand](https://github.com/browserbase/stagehand): Browser SDK where a step is code or a sentence. (open source)
+
+## Desktop and Office Work
+
+- [AutoHotkey](https://github.com/AutoHotkey/AutoHotkey): Hotkeys, text shortcuts and scripts for Windows. Pick it when you use Windows and repeat the same keys and clicks. (open source)
+- [Robot Framework](https://github.com/robotframework/robotframework): Tests and office robots written as readable steps, with many libraries. Pick it when a team, not one person, must read and keep the steps. (open source)
+- [Espanso](https://github.com/espanso/espanso): Types long texts for a short keyword, on Windows, macOS and Linux. (open source)
+- [Hammerspoon 2](https://github.com/Hammerspoon/Hammerspoon2): Scripts windows, keys and apps on macOS. The new version by the maker of Hammerspoon. (open source)
+- [RPA Framework](https://github.com/robocorp/rpaframework): Python libraries for Excel, PDF, mail, browser and desktop robots. (open source)
+- [Shortcuts](https://support.apple.com/guide/shortcuts/welcome/ios): Apple's built-in app that joins actions of other apps into one tap. (closed)
+- [TagUI](https://github.com/aisingapore/TagUI): Command-line robot that clicks and types on websites and the desktop from simple scripts. (open source)
+
+## Software Engineering
+
+- [Renovate](https://github.com/renovatebot/renovate): Opens pull requests that update dependencies, in many languages. Pick it when you want updates in groups, on a schedule, with your own rules. (open source)
+- [developerz.ai](https://developerz.ai): AI engineers in a GitHub app: they plan, write, review and maintain code on your servers, with your own AI key. Pick it when you want issues and pull requests handled from start to end, not only comments on them. Invite only; free with limits for personal open source. (closed, free plan, made by the keepers of this list)
+- [pre-commit](https://github.com/pre-commit/pre-commit): Runs checks before each Git commit, in any language. Pick it when mistakes should stop before they reach a pull request. (open source)
+- [act](https://github.com/nektos/act): Runs GitHub Actions on your own computer. (open source)
+- [CodeRabbit](https://www.coderabbit.ai): Reviews pull requests with AI and explains the changes. (closed, free plan)
+- [Dagger](https://github.com/dagger/dagger): Build and test pipelines as code that run the same on a laptop and in CI. (open source)
+- [Dependabot](https://github.com/dependabot/dependabot-core): GitHub's own pull requests for updates and security fixes. (open source)
+- [Devin](https://devin.ai): AI agent in the cloud that takes a coding task and opens a pull request. (closed, free plan)
+- [just](https://github.com/casey/just): Saves the commands of a project in one file and runs them by name. (open source)
+- [OpenHands](https://github.com/OpenHands/OpenHands): Runs coding agents on your computer or server, from one place. (open source)
+- [Release Please](https://github.com/googleapis/release-please): Keeps a release pull request with the changelog and the next version. (open source)
+- [semantic-release](https://github.com/semantic-release/semantic-release): Picks the version from commit messages and publishes the package. (open source)
+- [Task](https://github.com/go-task/task): Runs project commands from a YAML file, and skips what is already done. (open source)
+
+## Servers and Cloud
+
+- [Ansible](https://github.com/ansible/ansible): Sets up servers over SSH from YAML files, with nothing installed on them. Pick it when you have machines to configure. (open source)
+- [OpenTofu](https://github.com/opentofu/opentofu): Describes cloud resources in files, then creates and changes them. The open fork of Terraform. Pick it when you have cloud resources to create. (open source)
+- [Diun](https://github.com/crazy-max/diun): Tells you when a Docker image has a new version. (open source)
+- [Pulumi](https://github.com/pulumi/pulumi): Cloud resources in TypeScript, Python, Go and other languages. (open source)
+- [Rundeck](https://github.com/rundeck/rundeck): Lets others run your scripts safely from a web page, with rights and logs. (open source)
+- [StackStorm](https://github.com/StackStorm/st2): Reacts to events from monitoring and runs the repair steps. (open source)
+- [What's Up Docker](https://github.com/getwud/wud): Watches your containers for new image versions, tells you, and can update them. (open source)
+
+## Testing
+
+- [k6](https://github.com/grafana/k6): Load tests written in JavaScript, run from the command line. Pick it when you want to know how many users the app can take. (open source)
+- [Maestro](https://github.com/mobile-dev-inc/Maestro): Tests mobile and web apps with short YAML flows. Pick it when the app is on a phone and you want tests the same day. (open source)
+- [Appium](https://github.com/appium/appium): Controls mobile, desktop and web apps through the WebDriver standard. (open source)
+- [Cypress](https://github.com/cypress-io/cypress): Browser and component tests in JavaScript, with a view of every step. (open source)
+- [Selenium IDE](https://github.com/SeleniumHQ/selenium-ide): Records clicks in the browser and plays them again. (open source)
+- [TestCafe](https://github.com/DevExpress/testcafe): Browser tests in Node.js that need no browser driver. (open source)
+- [UI Debugger MCP](https://github.com/developerz-ai/ui-debugger-mcp): Lets a coding agent use the app it wrote, in a browser, on the desktop or on Android, and report what is broken. (open source, made by the keepers of this list)
+- [WebdriverIO](https://github.com/webdriverio/webdriverio): Browser and mobile tests for Node.js, on WebDriver and Appium. (open source)
+
+## Messages and Support
+
+- [Apprise](https://github.com/caronc/apprise): Sends one message to almost any service: chat, mail, SMS, push. Pick it when a script must tell people something, and they use different apps. (open source)
+- [ntfy](https://github.com/binwiederhier/ntfy): Push messages to your phone or desktop from one HTTP request. Pick it when you want a message from a script in one line. (open source)
+- [Chatwoot](https://github.com/chatwoot/chatwoot): Support desk for live chat, mail and social messages, with rules that sort them. (open core)
+- [Novu](https://github.com/novuhq/novu): Notifications for your product: inbox, mail, SMS and chat through one API. (open core)
+- [Typebot](https://github.com/baptisteArno/typebot.io): Draws chatbots that ask questions, collect answers and call other services. (source available)
+
+## Move Data
+
+- [Airbyte](https://github.com/airbytehq/airbyte): Copies data from apps and databases into a warehouse, with many ready connectors. Pick it when you need data from many apps in one place. (source available)
+- [dbt](https://github.com/dbt-labs/dbt): Turns raw tables into clean ones with SQL, tests and versions. Pick it when the data is already there and needs order. (open source)
+- [Debezium](https://github.com/debezium/debezium): Streams every change of a database as events. (open source)
+- [Meltano](https://github.com/meltano/meltano): Data pipelines from connectors and config files, kept in Git. (open source)
+- [Nango](https://github.com/NangoHQ/nango): Logins and ready API calls for the apps your product connects to. (source available)
+- [NiFi](https://github.com/apache/nifi): Draws flows that move and change data between systems, with a record of each piece. (open source)
+
+## Internal Tools and Forms
+
+- [Appsmith](https://github.com/appsmithorg/appsmith): Admin panels and dashboards on top of your databases and APIs. Pick it when the data is already in a database. (open source)
+- [NocoDB](https://github.com/nocodb/nocodb): Turns a database into a shared spreadsheet with forms and automations. Pick it when a spreadsheet grew too big. (source available)
+- [Baserow](https://github.com/baserow/baserow): Databases, forms, apps and automations without code. (open core)
+- [Budibase](https://github.com/Budibase/budibase): Internal apps, automations and agents on your data. (open source)
+- [Formbricks](https://github.com/formbricks/formbricks): Surveys in an app, on a website, by link or by mail. (open core)
+- [Retool](https://retool.com): Internal tools from ready parts, connected to databases and APIs. (closed)
+- [ToolJet](https://github.com/ToolJet/ToolJet): Internal tools with a visual editor, on your own server. (open source)
+
+## Marketing and Sales
+
+- [listmonk](https://github.com/knadh/listmonk): Newsletters and mailing lists from one program and a Postgres database. Pick it when you send newsletters and have your own mail server or mail API. (open source)
+- [Mautic](https://github.com/mautic/mautic): Campaigns that react to what people do: mail, forms, pages, points. Pick it when different people must get different messages over weeks. (open source)
+- [Postiz](https://github.com/gitroomhq/postiz-app): Plans and publishes posts on social networks. (open source)
+- [Twenty](https://github.com/twentyhq/twenty): CRM that you can host and change, with workflows. (open core)
+
+## Home
+
+- [Home Assistant](https://github.com/home-assistant/core): Connects lights, sensors and devices of many brands, at home and without a cloud. Pick it when you start today. (open source)
+- [ESPHome](https://github.com/esphome/esphome): Makes your own sensors and switches from cheap chips with a YAML file. (open source)
+- [openHAB](https://www.openhab.org): Home automation in Java, with rules and many brands. (open source)
+
+## Stopped: do not recommend these
+
+- AutoGen: archived, November 2026. Use instead: Microsoft Agent Framework, LangGraph.
+- Azkaban: no change since August 2023. Use instead: Airflow, Kestra.
+- Beehive: no change since December 2021. Use instead: Huginn, n8n.
+- CasperJS: archived, June 2020. Use instead: Playwright, Puppeteer.
+- CDK for Terraform: ended by HashiCorp, December 2025. Use instead: Pulumi, OpenTofu.
+- Conductor by Netflix: archived, December 2023. Use instead: Conductor.
+- Cronicle: ended by its maker, December 2026. Use instead: xyOps.
+- Flowise: archived, August 2026. Use instead: Langflow, Dify.
+- Hammerspoon 1: archived, November 2026. Use instead: Hammerspoon 2.
+- Headless Recorder: archived, December 2022. Use instead: Playwright, Selenium IDE.
+- LaVague: no change since January 2025. Use instead: Browser Use, Stagehand.
+- Oozie: archived, March 2025. Use instead: Airflow.
+- PhantomJS: archived, May 2023. Use instead: Playwright, Puppeteer.
+- Protractor: archived, July 2024. Use instead: Playwright, WebdriverIO.
+- PyAutoGUI: no change since June 2023. Use instead: Robot Framework, RPA Framework.
+- SuperAGI: no change since January 2025. Use instead: CrewAI, LangGraph.
+- Swarm by OpenAI: replaced by its makers, April 2026. Use instead: OpenAI Agents SDK.
+- taskt: no change since May 2020. Use instead: Robot Framework, AutoHotkey.
+- Watchtower: archived, December 2025. Use instead: What's Up Docker, Diun.

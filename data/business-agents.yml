@@ -1,0 +1,7 @@
+- { name: Lindy, url: "https://www.lindy.ai", licence: closed, pick: true, what: "Hosted AI assistant that connects to a team's tools and does tasks in them.", when: "a small team wants help with mail, meetings and follow-ups" }
+- { name: Onyx, repo: onyx-dot-app/onyx, licence: core, pick: true, what: "AI chat and search over a company's documents and apps, with any model.", when: "people lose time looking for answers and the data must stay with you" }
+- { name: Tesote AI, url: "https://www.tesote.ai", licence: closed, ours: true, pick: true, what: "AI agents that read the systems a company already runs on, starting with finance. A person approves what is hard to undo.", when: "you want cash position, reports and daily operations from your banks and ERP in one place", note: "Hosted; the price is set on a call." }
+- { name: Dust, url: "https://dust.tt", licence: closed, what: "Agents that a team builds and shares, connected to its knowledge and tools." }
+- { name: Glean, url: "https://www.glean.com", licence: closed, what: "Search, assistant and agents over the data of a large company." }
+- { name: Gumloop, url: "https://www.gumloop.com", licence: closed, what: "Agent builder for teams, where IT controls who can reach what." }
+- { name: Relevance AI, url: "https://relevanceai.com", licence: closed, what: "AI agents for sales and revenue teams." }

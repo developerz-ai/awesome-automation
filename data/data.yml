@@ -1,0 +1,6 @@
+- { name: Airbyte, repo: airbytehq/airbyte, licence: source, pick: true, what: "Copies data from apps and databases into a warehouse, with many ready connectors.", when: "you need data from many apps in one place" }
+- { name: dbt, repo: dbt-labs/dbt, licence: open, pick: true, what: "Turns raw tables into clean ones with SQL, tests and versions.", when: "the data is already there and needs order" }
+- { name: Debezium, repo: debezium/debezium, licence: open, what: "Streams every change of a database as events." }
+- { name: Meltano, repo: meltano/meltano, licence: open, what: "Data pipelines from connectors and config files, kept in Git." }
+- { name: Nango, repo: NangoHQ/nango, licence: source, what: "Logins and ready API calls for the apps your product connects to." }
+- { name: NiFi, repo: apache/nifi, licence: open, what: "Draws flows that move and change data between systems, with a record of each piece." }

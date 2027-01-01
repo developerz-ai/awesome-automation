@@ -1,0 +1,3 @@
+- { name: Home Assistant, repo: home-assistant/core, licence: open, pick: true, what: "Connects lights, sensors and devices of many brands, at home and without a cloud.", when: "you start today" }
+- { name: ESPHome, repo: esphome/esphome, licence: open, what: "Makes your own sensors and switches from cheap chips with a YAML file." }
+- { name: openHAB, repo: openhab/openhab-core, url: "https://www.openhab.org", licence: open, what: "Home automation in Java, with rules and many brands." }

@@ -1,0 +1,13 @@
+{
+  "name": "awesome-automation",
+  "private": true,
+  "description": "Automation tools sorted by the job they do, checked every week.",
+  "license": "CC0-1.0",
+  "type": "module",
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "health": "bun scripts/health.ts",
+    "site": "bun scripts/site.ts"
+  },
+  "devDependencies": { "@types/bun": "1.5.0" }
+}

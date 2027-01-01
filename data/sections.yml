@@ -1,0 +1,18 @@
+# The order on the page. `need` ends "I want to …". `see` names entries of other sections that also fit.
+- { id: connect, title: Connect Apps Without Code, need: "connect apps without writing code" }
+- { id: code, title: Workflows in Code, need: "write workflows in code that survive a crash" }
+- { id: schedule, title: Run on a Schedule, need: "run scripts on a schedule and know when one fails" }
+- { id: business-agents, title: AI Agents for a Business, need: "give a team AI agents that know the company's data", see: [Zapier, Sim] }
+- { id: build-agents, title: Build Your Own AI Agents, need: "build my own AI agents" }
+- { id: finance, title: Finance and Invoices, need: "automate invoices, books and reports", see: [Tesote AI] }
+- { id: documents, title: Documents and Signatures, need: "read, sort and sign documents" }
+- { id: browser, title: Websites and Browsers, need: "click through websites or collect data from them" }
+- { id: desktop, title: Desktop and Office Work, need: "automate my own computer" }
+- { id: engineering, title: Software Engineering, need: "automate the work around code" }
+- { id: servers, title: Servers and Cloud, need: "set up servers and cloud the same way each time" }
+- { id: testing, title: Testing, need: "test an app without clicking", see: [Playwright, Robot Framework, Selenium] }
+- { id: messages, title: Messages and Support, need: "send notifications or answer customers" }
+- { id: data, title: Move Data, need: "move data between systems" }
+- { id: apps, title: Internal Tools and Forms, need: "build an internal tool or a form quickly" }
+- { id: marketing, title: Marketing and Sales, need: "automate newsletters, posts and sales" }
+- { id: home, title: Home, need: "automate my home" }

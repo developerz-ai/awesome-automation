@@ -1,0 +1,5 @@
+- { name: Dagu, repo: dagucloud/dagu, licence: open, pick: true, what: "Runs scripts, SSH commands and containers from YAML files, with a web page to watch them.", when: "cron is not enough and a big platform is too much" }
+- { name: Healthchecks, repo: healthchecks/healthchecks, licence: open, pick: true, what: "Waits for a ping from each job and tells you when one did not come.", when: "you have cron jobs and would not notice if one stopped" }
+- { name: Dkron, repo: dkron-io/dkron, licence: open, what: "Cron on several machines, which keeps going when one fails." }
+- { name: Ofelia, repo: mcuadros/ofelia, licence: open, what: "Cron for Docker: runs jobs in containers on a schedule." }
+- { name: xyOps, repo: pixlcore/xyops, licence: open, what: "Schedules jobs on many servers, with visual workflows, monitoring and alerts. The successor of Cronicle." }
